@@ -8,4 +8,4 @@
 
 ## Sugestie od Nowaka
 * Zrealizować ten moduł w Pythonie. Warto?
-Z punktu wielojęzykowości: warto, poza tym: nie
+>Z punktu wielojęzykowości: warto, poza tym: nie
